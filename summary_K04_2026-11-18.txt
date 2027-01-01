@@ -1,0 +1,1 @@
+centre=K04 date=2026-11-18 slips=133 paid=119 rejected=12 duplicates=2 litres=785.7 amount=30809.35
